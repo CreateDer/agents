@@ -8,7 +8,7 @@ Follow these steps:
 
 
 # CONVERT
-- convert it to prd.json in your ralph directory.
+- use prd-generator agent to convert it to prd.json in your ralph directory.
 
 # RESULT
-- Save to `ralph/prd.json`
+- Save to `../ralph/prd.json`
