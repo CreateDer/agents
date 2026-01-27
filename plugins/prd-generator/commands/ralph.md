@@ -10,8 +10,33 @@ Follow these steps:
 # CONVERT
 - spawn `prd-generator` agent to convert it to Ralph's JSON format in your ralph directory.
 
-# RESULT
-- Save to `/ralph/prd.json` if exists create new one as format `/ralph/prd[number].json` 
+
+# Output
+## Format
+```json
+{
+  "project": "[Project Name]",
+  "branchName": "ralph/[feature-name-kebab-case]",
+  "description": "[Feature description from PRD title/intro]",
+  "userStories": [
+    {
+      "id": "US-001",
+      "title": "[Story title]",
+      "description": "As a [user], I want [feature] so that [benefit]",
+      "acceptanceCriteria": [
+        "Criterion 1",
+        "Criterion 2",
+        "Typecheck passes"
+      ],
+      "priority": 1,
+      "passes": false,
+      "notes": ""
+    }
+  ]
+}
+```
+## Result
+save to `/ralph/prd.json` if exists create new one as `/ralph/prd[number].json` 
 
 # IMPORTANT
 - Do NOT start implementing. Just create the Ralph's JSON.
