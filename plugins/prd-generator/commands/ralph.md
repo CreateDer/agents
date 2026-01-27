@@ -8,7 +8,10 @@ Follow these steps:
 
 
 # CONVERT
-- use prd-generator agent to convert it to prd.json in your ralph directory.
+- spawn `prd-generator` agent to convert it to Ralph's JSON format in your ralph directory.
 
 # RESULT
-- Save to `../ralph/prd.json`
+- Save to `/ralph/prd.json` if exists create new one as format `/ralph/prd[number].json` 
+
+# IMPORTANT
+- Do NOT start implementing. Just create the Ralph's JSON.
