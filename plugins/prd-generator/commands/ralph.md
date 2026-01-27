@@ -3,16 +3,15 @@ Please convert the existing PRD: $ARGUMENTS by spawn prd-generator agent to conv
 Follow these steps:
 
 # PLAN
-- find existing [$ARGUMENTS] PRD.
-- Take a PRD (markdown file or text)
-
+- Receive [$ARGUMENTS] a exiting PRDs from the user
+- find existing [$ARGUMENTS] PRDs.
+- Take a PRDs (markdown file or text)
+- Understand the PRDs
 
 # CONVERT
-- spawn `prd-generator` agent to convert it to Ralph's JSON format in your ralph directory.
+- spawn `prd-generator` agent to convert it to Ralph's JSON format.
 
-
-# Output
-## Format
+## Output Format
 ```json
 {
   "project": "[Project Name]",
@@ -36,7 +35,8 @@ Follow these steps:
 }
 ```
 ## Result
-save to `/ralph/prd.json` if exists create new one as `/ralph/prd[number].json` 
+- save to `/ralph/prd.json` if exists create new one as `/ralph/prd[number].json` 
 
 # IMPORTANT
 - Do NOT start implementing. Just create the Ralph's JSON.
+- Must follow the Ralph's JSON output format.

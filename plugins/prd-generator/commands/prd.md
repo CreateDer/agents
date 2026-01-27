@@ -14,7 +14,7 @@ Follow these steps:
 - Commit your changes after each step
 
 # RESULT
-- Save to `tasks/prd-[feature-name].md`
+- Save to `specs/prd-[feature-name].md`
 
 # IMPORTANT
 - Do NOT start implementing. Just create the PRD.
