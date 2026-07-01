@@ -1,71 +1,43 @@
 {
-"name": "createder-agents",
-"owner": {
-"name": "Createder co,ltd",
-"email": "contact@createder.com",
-"url": "https://vibe.createder.com"
-},
-"metadata": {
-   "description": "Createder plublish agents for Claude",
-  "version": "1.0.0"
-},
-"plugins": [
-{
-  "name": "elysia-expert",
-  "description": "elysia expert agents for Claude",
-  "source": "./plugins/elysia-expert",
-  "version": "1.0.0",
-  "author": {
-    "name": "Prasert Jaipet",
-    "url": "https://medium.com/prasert"
+  "name": "createder-agents",
+  "owner": {
+    "name": "Createder co,ltd",
+    "email": "contact@createder.com",
+    "url": "https://vibe.createder.com"
   },
-  "homepage": "https://vibe.createder.com",
-  "repository": "https://github.com/createder/agents",
-  "license": "MIT",
-  "keywords": [
-    "debugging",
-    "developer-experience",
-    "troubleshooting",
-    "essential"
-  ],
-  "category": "backend development",
-  "strict": false, 
-  "commands": ["./commands/issue.md", "./commands/task.md","./commands/prompt.md"],
-  "agents": [
-    "./agents/elysia-expert.md"
-  ],
-  "skills": [
-    "./skills/elysia-expert.md"
+  "description": "Createder publish agents for Claude",
+  "plugins": [
+    {
+      "name": "elysia-expert",
+      "source": "./plugins/elysia-expert",
+      "description": "elysia expert agents for Claude",
+      "version": "1.0.0",
+      "author": { "name": "Prasert Jaipet", "url": "https://medium.com/prasert" },
+      "homepage": "https://vibe.createder.com",
+      "repository": "https://github.com/createder/agents",
+      "license": "MIT",
+      "keywords": ["debugging", "developer-experience", "troubleshooting", "essential"],
+      "category": "backend development",
+      "strict": false,
+      "commands": ["./commands/issue.md", "./commands/task.md", "./commands/prompt.md"],
+      "agents": ["./agents/elysia-expert.md"],
+      "skills": ["./skills/elysia-framework"]
+    },
+    {
+      "name": "prd-generator",
+      "source": "./plugins/prd-generator",
+      "description": "PRD generation agents for Claude",
+      "version": "1.0.0",
+      "author": { "name": "Prasert Jaipet", "url": "https://medium.com/prasert" },
+      "homepage": "https://vibe.createder.com",
+      "repository": "https://github.com/createder/agents",
+      "license": "MIT",
+      "keywords": ["business-analysis", "requirement-spec", "documenting", "requirement-gathering"],
+      "category": "software design",
+      "strict": false,
+      "commands": ["./commands/prd.md", "./commands/ralph.md"],
+      "agents": ["./agents/prd-generator.md"],
+      "skills": ["./skills/prd", "./skills/ralph"]
+    }
   ]
-},
-{
-  "name": "prd-generator",
-  "description": "PRD generation agents for Claude",
-  "source": "./plugins/prd-generator",
-  "version": "1.0.0", 
-  "author": {
-    "name": "Prasert Jaipet",
-    "url": "https://medium.com/prasert"
-  },
-  "homepage": "https://vibe.createder.com",
-  "repository": "https://github.com/createder/agents",
-  "license": "MIT",
-  "keywords": [
-    "business analysis",
-    "software requirment spec",
-    "documenting",
-    "requirement gathering"
-  ],
-  "category": "software design",
-  "strict": false, 
-  "commands": ["./commands/prd.md", "./commands/ralph.md"],
-  "agents": [
-    "./agents/prd-generator.md"
-  ],
-  "skills": [
-    "./skills/prd.md",
-    "./skills/ralph.md"
-  ]
-}
-]
 }
